@@ -1,5 +1,6 @@
 @font-face {
-  font-family: "VCR";
+  font-family: Arial, sans-serif;
+
   src: url("/fonts/VCRosdNEUE.ttf") format("truetype");
   font-style: normal;
   font-display: swap;
